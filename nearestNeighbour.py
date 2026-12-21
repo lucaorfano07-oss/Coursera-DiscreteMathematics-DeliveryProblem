@@ -1,6 +1,6 @@
 #The questions for this problem is:"Implement the Nearest Neighbors Heuristic for the Traveling Salesman Problem. Your algorithm should start with the vertex number 0, and then each time select the closest vertex among the ones which don't yet belong to the cycle."
 import networkx as nx
-def nearest_neighbours(g):
+def nearest_neighbors(g):
     current_node = 0
     path = [current_node]
     n = g.number_of_nodes()
